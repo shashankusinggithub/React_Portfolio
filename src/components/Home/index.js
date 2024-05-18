@@ -56,17 +56,21 @@ const Home = () => {
           <Link to="/contact" className="flat-button">
             CONTACT ME
           </Link>
-          <Link
+          {/* <Link
             to="/Resume/Shashank's Resume.pdf"
             className="flat-button"
             target="_blank"
             download
           >
             DOWNLOAD RESUME
-          </Link>
-          {/* <a href="https://drive.google.com/file/d/1Udwr6GF3XzewJ7HX5CNl6VN1LSoPzifg/view" className="flat-button">
-            DOWNLOAD RESUME
-          </a> */}
+          </Link> */}
+          <a
+            href="https://drive.google.com/file/d/13DIVzJAuWaEOEswxLRxpHmcGr1f6UYAs/view"
+            className="flat-button"
+            target="_blank"
+          >
+            VIEW RESUME
+          </a>
         </div>
         <div className="logobig">
           <Logo />
