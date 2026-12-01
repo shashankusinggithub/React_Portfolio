@@ -1,0 +1,24 @@
+{
+  "files": {
+    "main.css": "/static/css/main.db1814f0.css",
+    "main.js": "/static/js/main.fb3f6f26.js",
+    "static/js/787.67b99310.chunk.js": "/static/js/787.67b99310.chunk.js",
+    "static/media/Instagram-Icon.png": "/static/media/Instagram-Icon.39b4810afed9f1a9318c.png",
+    "static/media/github.png": "/static/media/github.2d85fb703b5237e71d47.png",
+    "static/media/helvetica-neu.ttf": "/static/media/helvetica-neu.8a19678078a6b21c8057.ttf",
+    "static/media/LaBelleAurore.woff": "/static/media/LaBelleAurore.9c5433c64baa43d1d274.woff",
+    "static/media/LaBelleAurore.woff2": "/static/media/LaBelleAurore.a83c1c58fd7e43972e4a.woff2",
+    "static/media/logo-s.png": "/static/media/logo-s.bfc9f81846bda5218dab.png",
+    "static/media/linkedin.png": "/static/media/linkedin.bb933d6809d6410387a0.png",
+    "static/media/CoolveticaRg-Regular.woff": "/static/media/CoolveticaRg-Regular.8307bfa187bccdc55f4d.woff",
+    "static/media/CoolveticaRg-Regular.woff2": "/static/media/CoolveticaRg-Regular.7d1f3b1dd46ad6557a17.woff2",
+    "index.html": "/index.html",
+    "main.db1814f0.css.map": "/static/css/main.db1814f0.css.map",
+    "main.fb3f6f26.js.map": "/static/js/main.fb3f6f26.js.map",
+    "787.67b99310.chunk.js.map": "/static/js/787.67b99310.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.db1814f0.css",
+    "static/js/main.fb3f6f26.js"
+  ]
+}
